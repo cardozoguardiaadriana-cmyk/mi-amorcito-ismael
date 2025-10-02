@@ -1,0 +1,3 @@
+function mostrarMensaje() {
+  alert('Hoy es el día del novio, mi amor, y quiero recordarte lo mucho que te quiero. Eres una persona muy especial para mí, y lo que siento por ti es incluso más fuerte que al principio. Estoy muy enamorada de ti ❤️. Esta es la primera vez que hago algo así, pero lo hago como una demostración de mi amor, y quiero seguir haciéndolo más seguido. Gracias por ser un buen novio, por darme un poco de tu tiempo y por hacerme feliz cada día. Te amo muchísimo 💕');
+}
